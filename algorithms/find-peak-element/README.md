@@ -8,6 +8,19 @@
 
 ## Solutions
 
+### ☕ Java — Approach 2 (`solution_2.java`)
+
+- **Synchronized:** December 25, 2026
+- **Language:** `Java`
+- **Source File:** [`solution_2.java`](solution_2.java)
+
+#### ⏱️ Complexity Analysis
+
+> Time: Not provided  
+> Space: Not provided
+
+---
+
 ### ☕ Java (`solution.java`)
 
 - **Synchronized:** December 25, 2026
